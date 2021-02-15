@@ -2,7 +2,7 @@
 
 Django Baton v2 is not fully backward compatible, in the sense that it drops support for Django 1 and python 2. So who is still using Django < 2.1 should continue using baton 1.13.
 
-Migrating from Baton 1 to Baton 2 is straightforward. It should just work unless you've overridden the `admin/base_site.html` template. In such case you should edit it to respect the template which uses a different approach to inject options in Baton module:
+Migrating from Baton 1 to Baton 2 is straightforward. It should just work unless you've overridden the `admin/base_site.html` template. In such case you should edit it to respect the new template which uses a different approach to inject options in Baton module:
 
 ``` HTML
 {% extends "admin/base.html" %}
