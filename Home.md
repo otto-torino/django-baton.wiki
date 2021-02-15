@@ -39,7 +39,7 @@ Migrating from Baton 1 to Baton 2 is straightforward. It should just work unless
 
 This is the new `admin/base_site.html` template, so you need to change your template to respect the relevant parts which differ on respect to previous versions:
 
-``` 
+``` html
 {% baton_config as conf %}
 {{ conf | json_script:"baton-config" }}
 <script>
